@@ -13,7 +13,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-6y5nlcc0%c334n8!@i&rcrrxys#8&%)wkerx6agls3w%7p)7*u'
 DEBUG = True
 ALLOWED_HOSTS = []
-
+# huma munir
 # Application definition
 INSTALLED_APPS = [
     'django.contrib.admin',
